@@ -1,0 +1,7 @@
+# Minimal requirements - install these first
+fastapi
+uvicorn[standard]
+requests
+beautifulsoup4
+feedparser
+python-dotenv 

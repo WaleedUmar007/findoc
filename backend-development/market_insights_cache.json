@@ -1,0 +1,123 @@
+{
+  "generated_at": "2025-08-10T16:05:04.444705",
+  "market_sentiment": {
+    "overall": "BULLISH",
+    "confidence": 53.5,
+    "assets": [
+      {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "type": "crypto",
+        "sentiment": "bullish",
+        "confidence": 56.00000000000001,
+        "current_price": 4.0,
+        "price_change": null,
+        "recommendation": "BUY",
+        "recommendation_confidence": 65.0,
+        "key_factors": [
+          "1.  **Positive News Sentiment:** The predominantly positive news coverage suggests a favorable perception of Polkadot, which can attract investors and developers over time.",
+          "2.  **Large Market Cap:** A market capitalization of $6.09 billion indicates a relatively established project with significant liquidity, reducing the risk of extreme volatility compared to smaller altcoins.",
+          "3.  **Sideways Price Action:** The lack of clear upward or downward momentum suggests a period of consolidation, which could precede a significant price movement in either direction. This warrants a wait-and-see approach."
+        ],
+        "analysis_summary": {
+          "company_symbol": "DOT",
+          "company_name": "Polkadot",
+          "analysis_timestamp": "2025-08-10T16:00:00.170589",
+          "overall_status": "completed",
+          "data_quality": "high",
+          "key_metrics": {
+            "current_price": 4.0,
+            "daily_change": null,
+            "volume": null,
+            "total_news": 10,
+            "news_sentiment": {
+              "positive": 8,
+              "negative": 0,
+              "neutral": 2
+            },
+            "correlation_level": "none",
+            "correlation_confidence": 0.56
+          },
+          "recommendations": [
+            "No significant correlation detected between news sentiment and stock performance",
+            "Predominantly positive news coverage (80.0% of 10 articles)",
+            "Stock showing sideways movement with minimal momentum",
+            "NEUTRAL - Mixed signals, recommend monitoring for clearer trends",
+            "AI Analysis: ## INVESTMENT ANALYSIS: Polkadot (DOT)\n\n### 1. EXECUTIVE SUMMARY\n\n*   **Overall Recommendation:** HOLD\n*   **Confidence Level:** 65%\n*   **Target Time Horizon:** Medium-Term (6-12 months)\n*   **Key Th..."
+          ],
+          "risk_factors": [],
+          "opportunities": [],
+          "next_steps": [
+            "Monitor for any significant news or price movements",
+            "Consider position sizing based on risk tolerance"
+          ]
+        }
+      },
+      {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "type": "crypto",
+        "sentiment": "neutral",
+        "confidence": 51.0,
+        "current_price": 0.79029,
+        "price_change": null,
+        "recommendation": "BUY",
+        "recommendation_confidence": 65.0,
+        "key_factors": [
+          "1.  **Mixed News Sentiment:** The balanced mix of positive, negative, and neutral news contributes to price consolidation and uncertainty. It prevents a clear bullish or bearish trend from emerging.",
+          "2.  **Low Volatility:** The minimal price change indicates a period of stability, but also a lack of strong buying or selling pressure. This can be a precursor to a breakout or breakdown, but the direction is currently unclear.",
+          "3.  **Weak News-Price Correlation:** The absence of a strong correlation between news sentiment and price movement suggests that other factors are more influential in driving ADA's price, such as broader market trends or whale activity."
+        ],
+        "analysis_summary": {
+          "company_symbol": "ADA",
+          "company_name": "Cardano",
+          "analysis_timestamp": "2025-08-10T16:00:38.965706",
+          "overall_status": "completed",
+          "data_quality": "high",
+          "key_metrics": {
+            "current_price": 0.79029,
+            "daily_change": null,
+            "volume": null,
+            "total_news": 10,
+            "news_sentiment": {
+              "positive": 4,
+              "negative": 2,
+              "neutral": 4
+            },
+            "correlation_level": "none",
+            "correlation_confidence": 0.51
+          },
+          "recommendations": [
+            "No significant correlation detected between news sentiment and stock performance",
+            "Mixed news coverage with balanced sentiment (10 articles analyzed)",
+            "Stock showing sideways movement with minimal momentum",
+            "NEUTRAL - Mixed signals, recommend monitoring for clearer trends",
+            "AI Analysis: ## INVESTMENT ANALYSIS: Cardano (ADA)\n\n### 1. EXECUTIVE SUMMARY\n\n*   **Overall Recommendation:** HOLD\n*   **Confidence Level:** 65%\n*   **Target Time Horizon:** Medium-Term (6-12 months)\n*   **Key The..."
+          ],
+          "risk_factors": [],
+          "opportunities": [],
+          "next_steps": [
+            "Monitor for any significant news or price movements",
+            "Consider position sizing based on risk tolerance"
+          ]
+        }
+      }
+    ]
+  },
+  "ai_recommendations": [],
+  "key_metrics": {
+    "fear_greed_index": 53,
+    "market_volatility": "Medium",
+    "trend_strength": "Neutral"
+  },
+  "market_analysis": "**Market Overview**: Current analysis shows strong bullish momentum across multiple sectors with moderate confidence. Risk management and position sizing remain critical in the current environment.\n\n**Cryptocurrency Markets**: Bullish sentiment with 1/2 assets showing positive signals. Key movements: Polkadot (bullish). Bitcoin and major altcoins are setting the tone for the broader crypto market.",
+  "top_movers": [],
+  "analysis_summary": {
+    "total_assets_analyzed": 2,
+    "crypto_count": 2,
+    "stock_count": 0,
+    "bullish_count": 1,
+    "bearish_count": 0,
+    "neutral_count": 1
+  }
+}
